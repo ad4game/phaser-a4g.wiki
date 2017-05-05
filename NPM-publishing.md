@@ -6,7 +6,7 @@ Logining to https://www.npmjs.com with this command:
 
 2. `npm login` 
   * Username: ad4game
-  * Password: testfortest
+  * Password: ***
   * Email: devops@a4g.com
 
 After did some changing code you should run this command for increment package version : 
